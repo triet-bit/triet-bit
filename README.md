@@ -1,16 +1,36 @@
-## Hi there 👋
+<h1 align="center">triet-bit</h1>
 
-<!--
-**triet-bit/triet-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h4 align="center">Junior Student at HCMUT | AI Engineer Intern</h4>
 
-Here are some ideas to get you started:
+<p align="center">
+  I like to peek under the hood of AI architectures and understand how the elegent mechanism making those actually work. 
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+###
+
+<h6 align="center">I code with</h6>
+
+###
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=pytorch" height="60" alt="pytorch logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=fastapi" height="60" alt="fastapi logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=mysql" height="60" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=mongodb" height="60" alt="mongodb logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=redis" height="60" alt="redis logo"  />
+  <img width="12" />
+</div>
+
+###
+
+<!-- <h6 align="center">I'm also familiar with</h6> -->
+
+
+
+###
